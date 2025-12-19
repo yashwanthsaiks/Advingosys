@@ -1,0 +1,55 @@
+.logos {
+    height: 200px;
+    display: flex;
+    overflow: hidden;
+    width: 100vw; /* Ensures it fits within the viewport */
+    position: relative;
+  }
+  
+  .logo-slide {
+    display: flex;
+    gap: 100px; /* Adds spacing between images */
+    animation: slide 10s linear infinite;
+    min-width: 100%; /* Ensures content doesn't force zooming */
+    margin-top: 30px;
+  }
+  
+  .logo-slide img {
+    height: 100px; /* Adjust as needed */
+    width: auto;
+    object-fit: contain;
+  }
+  
+  /* Infinite scrolling effect */
+  @keyframes slide {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }
+  .partner-container{
+    color: black;
+    padding: 20px;
+    margin-top: -50px;
+    text-align: center;
+  }
+  .partner-container p{
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  #partner{
+    
+  }
+
+  #partner-text{
+    margin-top: 5px;
+    font-size: 1.3rem;
+  }
+  /* Ensure the viewport is not scaling unexpectedly */
+  html, body {
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    width: 100vw;
+  }
+  

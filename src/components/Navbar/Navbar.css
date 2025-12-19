@@ -1,0 +1,36 @@
+.navbar{
+  height: 75px;
+  background-color: rgba(1, 0, 0, 0.892);
+  color: white;
+}
+.navbar img{
+  height: 50px;
+  width: 250px;
+  margin-top: -30px;
+  padding: 40px 20px;
+}
+
+.navbar ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  margin-top: -65px;
+ 
+}
+
+.navbar li{
+  list-style: none;
+  margin: 0 1.3rem;
+  margin-bottom: 5%;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.navbar li:hover{
+  cursor: pointer;
+ color: rgba(231, 227, 227, 0.892);
+  
+
+}

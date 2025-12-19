@@ -1,0 +1,49 @@
+.genai-section {
+    /* Dark-blue background similar to the snippet */
+    background-color: black;
+    color: #ffffff;
+    text-align: center;
+    margin-top: -50px;
+    padding: 60px 20px;
+    font-family: Arial, sans-serif; /* or any corporate font */
+    /* border-radius: 10px; */
+  }
+  
+  .genai-heading {
+    font-size: 2.2rem;
+    max-width: 800px;;
+    margin: 40px auto 40px auto; /* Center the heading */
+  }
+  
+  .genai-cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap; /* Wrap on smaller screens */
+    gap: 40px;
+  }
+  
+  .genai-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 200px;
+    text-align: center;
+  }
+  
+  .genai-icon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+  }
+  
+  .genai-card h3 {
+    font-size: 1.1rem;
+    line-height: 1.4;
+    margin: 0;
+  }
+  
+  .genai-divider {
+    width: 1px;
+    height: 60px;
+    background-color: #ffffff;
+  }

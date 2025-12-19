@@ -1,0 +1,57 @@
+/* Ensure the container has relative positioning */
+.card-carousel {
+    position: relative;
+    width: 100%;
+    max-width: 1300px;
+    padding: 20px 40px;
+    overflow: hidden;
+}
+
+/* Adjust Swiper container */
+.swiper {
+    overflow: visible;
+    padding: 40px 50px;
+}
+
+/* Ensure Swiper navigation buttons are properly positioned */
+.swiper-button-prev,
+.swiper-button-next {
+    position: absolute;
+    top: 50%;
+
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background: black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.swiper-button-prev {
+    left: -20px; /* Adjust this value if needed */
+}
+
+.swiper-button-next {
+    right: -20px; /* Adjust this value if needed */
+}
+
+/* Change arrow color */
+.swiper-button-prev::after,
+.swiper-button-next::after {
+    font-size: 18px;
+    color: #5372f0;
+}
+
+/* Hover effect */
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+    background: rgba(83, 114, 240, 0.8);
+}
+
+.swiper-button-prev:hover::after,
+.swiper-button-next:hover::after {
+    color: #fff;
+}

@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+  }
+  .slider{
+    position: relative;
+    width: 100%;
+    height: 390px;
+    overflow: hidden;
+  }
+  .item{
+    position: absolute;
+    width: 600px;
+    height: 355px;
+    text-align: justify;
+    background-color: white;
+    border-radius: 30px;
+    padding: 20px;
+    transition: 0.5s;
+    left: calc(50% - 300px);
+    top: 0;
+    color: black;
+  }
+  #next,#prev{
+    position: absolute;
+    top: 40%;
+    color: #fff;
+    background-color: transparent;
+    border: none;
+    font-size: 50px;
+    font-family: monospace;
+    font-weight: bold;
+    left: 50px;
+  } 
+  #next{
+    left: unset;
+    right: 50px;
+  }
+
+  img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+  }

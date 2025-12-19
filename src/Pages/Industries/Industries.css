@@ -1,0 +1,18 @@
+.industry-services{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    padding: 50px 0;
+    gap: 20px;
+        border-radius: 10px;
+        padding: 10px;
+        background: #fff;
+        width: 100%;
+        height: 100%;
+        overflow-y: auto;
+        scrollbar-width: thin; /* Firefox */
+        scrollbar-color: #5372f0 #dde4ff;
+        padding-right: 5px;
+    
+}
